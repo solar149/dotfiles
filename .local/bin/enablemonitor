@@ -1,0 +1,9 @@
+#!/bin/sh
+
+# enable both monitors and reset the bg
+
+#xrandr --output DP-2 --mode 1920x1080 --rate 144 --right-of DP-4
+#xrandr --output DP-4 --mode 1280x720 --rate 60 --left-of DP-2
+xrandr --output DP-4 --mode 1920x1080 --rate 144
+
+setbg &

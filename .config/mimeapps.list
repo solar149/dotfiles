@@ -1,0 +1,6 @@
+[Added Associations]
+video/matroska=org.kde.kdenlive.desktop;mpv.desktop;vlc.desktop;
+video/mp4=mpv.desktop;vlc.desktop;
+application/pdf=librewolf.desktop;
+image/png=nsxiv.desktop;
+image/gif=nsxiv.desktop;

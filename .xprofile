@@ -1,0 +1,27 @@
+#!/bin/sh
+
+# This file runs when logging into a graphical session.
+
+# Run separate scripts
+
+dwmbar      & # script for updating the status bar
+setbg       & # set the background
+picom       & # compositor, make things look epic
+unclutter   & # hides mouse on inactivity
+setxres     & # xorg things
+#easyeffects & # sound effect mixer
+
+# Set up keybindings
+xbindkeys
+
+# Set up monitors
+# Run 'xrandr' to see available monitors
+xrandr --output DP-4 --mode 1920x1080 --rate 144 --right-of DP-2
+#xrandr --output DP-2 --mode 1280x720 --rate 60 --left-of DP-4
+
+# Disable blank screen after inactivity
+xset s off
+xset -dpms
+
+# Doesn't work, needs fixing
+#redshift -l 59.9:10.7                            # redshift

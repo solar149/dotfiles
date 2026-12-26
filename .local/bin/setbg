@@ -1,0 +1,6 @@
+#!/bin/sh
+
+# This script sets the wallpaper of the x session using feh
+
+# feh --bg-fill ~/Pictures/wallpapers/rainy-forest.jpg
+~/.fehbg &

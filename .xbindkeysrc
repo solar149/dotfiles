@@ -1,0 +1,57 @@
+# For the benefit of emacs users: -*- shell-script -*-
+###########################
+# xbindkeys configuration #
+###########################
+#
+# Version: 1.8.7
+#
+# The format of a command line is:
+#    "command to start"
+#       associated key
+#
+#
+# A list of keys is in /usr/include/X11/keysym.h and in
+# /usr/include/X11/keysymdef.h
+# The XK_ is not needed.
+#
+# List of modifier:
+#   Release, Control, Shift, Mod1 (Alt), Mod2 (NumLock),
+#   Mod3 (CapsLock), Mod4, Mod5 (Scroll).
+#
+#
+# By defaults, xbindkeys does not pay attention with the modifiers
+# NumLock, CapsLock and ScrollLock.
+# Uncomment the lines above if you want to pay attention to them.
+#keystate_numlock = enable
+#keystate_capslock = enable
+#keystate_scrolllock= enable
+
+# Save screenshot to Pictures folder and add it to clipboard at the same time
+"maim -s | tee ~/Pictures/screenshots/screenshot-$(date +%Y-%m-%d_%H%M-%s).png | xclip -selection clipboard -t image/png"
+  Print #m:0x0 + c:107   # Print, yes had to add actual code for Print thing to work
+
+# Save screenshot ONLY to clipboard
+"maim -s | xclip -selection clipboard -t image/png"
+  Shift + Print
+
+#"librewolf"
+#  mod4 + f
+
+"systemctl suspend"
+  mod4 + l
+
+"wpctl set-volume @DEFAULT_SINK@ 5%+ && refbar"
+  XF86AudioRaiseVolume
+
+"wpctl set-volume @DEFAULT_SINK@ 5%- && refbar"
+  XF86AudioLowerVolume
+
+"setxkbmap us -variant colemak"
+  mod1 + c
+
+"setxkbmap us"
+  mod1 + u
+
+##################################
+# End of xbindkeys configuration #
+##################################
